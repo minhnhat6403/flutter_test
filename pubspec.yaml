@@ -1,0 +1,44 @@
+name: my_flutter_app
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Service locator
+  get_it: ^7.6.7
+
+  # Bloc for state management
+  flutter_bloc: ^8.1.4
+
+  # Value equality
+  equatable: ^2.0.5
+
+  # Functional programming
+  dartz: ^0.10.1
+
+  # Remote API (data_connection_checker đã deprecated → dùng connectivity_plus)
+  connectivity_plus: ^6.0.3
+  http: ^1.2.2
+
+  # Local cache
+  shared_preferences: ^2.3.2
+
+  cupertino_icons: ^1.0.8
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
